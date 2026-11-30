@@ -47,6 +47,16 @@ G Drive Link - https://drive.google.com/drive/u/1/folders/12IbQFiMvC_QCKyb4MF-QZ
 
 ```bash
 pip install -r requirements.txt
+
+
+
+
+
+
+jgritoijgnli
+
+
+nvlknl
 streamlit run app.py
 
 
