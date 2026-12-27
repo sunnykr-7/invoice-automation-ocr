@@ -60,5 +60,5 @@ nvlknl
 streamlit run app.py
 
 
----- the end -uujbgfbjgvhjuu
+---- the end -uujbgfb
 ffjedjri jfefjeofjeoo
